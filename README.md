@@ -6,7 +6,7 @@ This project fine-tunes a small open-weight instruct LLM (`Qwen2.5-1.5B-Instruct
 - **LoRA Adapter (Hugging Face Hub):** [aryanprooo/qwen2.5-1.5b-clinical-notes-lora](https://huggingface.co/aryanprooo/qwen2.5-1.5b-clinical-notes-lora)
 - **Notebook:** [`clinical_notes_finetune.ipynb`](./clinical_notes_finetune.ipynb)
 - **Hardware Used:** Google Colab — NVIDIA L4 GPU (22.0 GB VRAM)
-- **Time Spent:** `[FILL IN, e.g., 4.5 hours]`
+- **Time Spent:** `2 hr`
 
 ---
 
